@@ -1,0 +1,262 @@
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+html {
+    scroll-behavior: smooth;
+}
+ 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #252b3a;
+    line-height: 1.6;
+}
+ 
+/* Navigation using Flexbox */
+.header {
+    background-color: #182848;
+    padding: 18px 8%;
+}
+ 
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+ 
+.logo {
+    color: white;
+    font-size: 24px;
+}
+ 
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+ 
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+ 
+.nav-links a:hover {
+    color: #8fd3f4;
+}
+ 
+/* Home section */
+.hero {
+    min-height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 8%;
+    background: linear-gradient(135deg, #243b55, #141e30);
+    color: white;
+}
+ 
+.hero-content {
+    max-width: 700px;
+}
+ 
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+ 
+.hero p {
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+ 
+/* Buttons */
+.main-button {
+    display: inline-block;
+    background-color: #2878d0;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+ 
+.main-button:hover {
+    background-color: #185da9;
+}
+ 
+/* Main sections */
+.section {
+    width: 90%;
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+ 
+.section h2 {
+    text-align: center;
+    color: #182848;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+ 
+.section-description {
+    text-align: center;
+    color: #626b7a;
+    margin-bottom: 25px;
+}
+ 
+/* Contact form */
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+ 
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+ 
+.form-group label {
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+ 
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd2dc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+ 
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2878d0;
+}
+ 
+.form-group textarea {
+    resize: vertical;
+}
+ 
+.error-message {
+    color: #d62828;
+    font-size: 13px;
+    margin-top: 5px;
+    min-height: 16px;
+}
+ 
+.success-message {
+    color: #16803c;
+    font-weight: bold;
+    margin-top: 10px;
+}
+ 
+/* To-do list */
+.todo-container {
+    max-width: 650px;
+    margin: auto;
+}
+ 
+.todo-input-area {
+    display: flex;
+    gap: 10px;
+}
+ 
+.todo-input-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccd2dc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+ 
+.task-list {
+    list-style: none;
+    margin-top: 20px;
+}
+ 
+.task-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f0f4fa;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+ 
+.remove-button {
+    background-color: #d62828;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+ 
+.remove-button:hover {
+    background-color: #a91e1e;
+}
+ 
+/* Footer */
+.footer {
+    background-color: #182848;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+}
+ 
+/* Responsive layout */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+ 
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+ 
+    .hero h1 {
+        font-size: 28px;
+    }
+ 
+    .hero p {
+        font-size: 15px;
+    }
+ 
+    .section {
+        width: 92%;
+        padding: 20px;
+        margin: 25px auto;
+    }
+ 
+    .todo-input-area {
+        flex-direction: column;
+    }
+ 
+    .todo-input-area .main-button {
+        width: 100%;
+    }
+}
